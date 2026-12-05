@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | Aafreen Jerome| **Reg. No.:** | 26007104|
+| **Name:** |KANISHKA B| **Reg. No.:** | 26010203|
 |---|---|---|---|
 | **Date:** |28/11/2026 | **Batch / Section:** |26ODJ108 |
 
